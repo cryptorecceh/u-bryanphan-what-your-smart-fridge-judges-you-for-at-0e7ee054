@@ -10,12 +10,15 @@ instead of emitting a line the judge would never see.
 import os
 import sys
 
-# The line itself: three beats in one arc. Dad rolls an empty tortilla,
-# eats it standing in the fridge glow, then rolls a second one and calls
-# it dessert -- the last word reframes the first two beats.
+# The line itself: three beats in one arc. Dad counts ten grapes like a
+# dose of medicine, eats eleven, then shakes the bag level so the count
+# cannot be checked -- "audit" reframes the snack as a cover-up. It won
+# the internal two-way duel tournament and beat all three field mocks
+# (cheesecake sliver, nightlight/restraining order, diet tomorrow) in
+# both orders.
 LINE = (
-    "Fourth opening at 2 AM: Dad rolled a tortilla around absolutely "
-    "nothing, ate it in my glow, then rolled a second one for dessert."
+    "Fourth opening at 2 AM: Dad counted ten grapes like medicine, "
+    "ate eleven, then shook the bag level to defeat the audit."
 )
 
 MAX_CHARS = 180
